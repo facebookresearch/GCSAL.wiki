@@ -1,4 +1,4 @@
-# Welcome to the GCSAL wiki
+# Welcome to the GCSAL Wiki
 
 ## Summary
 The Global Climate Statistical Analysis Library (GCSAL) allows one to view climate statistics formulated from over 60 years of radiosonde data from weather balloons launched at more than 3000 locations around the world! The GCSAL efficiently
@@ -11,14 +11,14 @@ GCSAL is a software package written in MATLAB that allows the user to
 * quickly access the data, aggregate statistics, and generate plots.
 
 ## Station Search
-One can filter the radiosonde climate data from specific stations.  For example, the station search function allows one to find stations by latitude and longitude and by countries.  It also supports advanced operations such as union and intersection of station sets and filter by regular expression.  Below is a sample plot of all stations that are within +/- 35 deg latitude and cover some of the [internet.org](http://www.internet.org) countries.
+One can filter the radiosonde climate data from specific stations.  For example, the station search function allows one to find stations by latitude and longitude and by countries.  It also supports advanced operations such as union and intersection of station sets and filter by regular expression.  Below is a sample plot of all the radiosonde launch stations in some of the [internet.org](http://www.internet.org) countries that are within +/- 35 deg latitude.
 
-![Figure: radiosonde launch stations in some of the [internet.org](http://www.internet.org) countries that are within +/- 35 deg latitude](https://)
+![Figure: radiosonde launch stations in some of the internet.org countries that are within +/- 35 deg latitude](images/stations.png)
 
 ## Data Query
-Once a set of stations is specified, one can query the database to obtain the climate data on altitude, wind speed, wind direction, atmospheric pressure, temperature, relative humidity, and dewpoint depression.  One can also narrow down the data query by providing additional constraints such as the time of day, months, and years the data was collected.  Below is a sample histogram of the number of data measurements taken in December between 12 am and 6 am and in the years 1960 to 2020.
+Once a set of stations is specified, one can query the database to obtain the climate data on altitude, wind speed, wind direction, atmospheric pressure, temperature, relative humidity, and dewpoint depression.  One can also narrow down the data query by providing additional constraints such as the time of day, months, and years the data was collected.  Below is a sample histogram of the number of measurements taken in December between 12 am and 6 am and in the years 1960 to 2020.
 
-![Figure: histogram of the number of measurements in December between 12 am and 6 am and from 1960 to 2020](https://)
+![Figure: histogram of the number of measurements in December between 12 am and 6 am and from 1960 to 2020](images/occurs.png)
 
 ## Data Analysis
 
@@ -26,14 +26,14 @@ Once a set of stations is specified, one can query the database to obtain the cl
 
 GCSAL provides functions for one dimensional and two-dimensional statistical data analysis.  The function plots the histogram, pdf, and cdf of the climate data.  The user can specify data filters using any data fields in a measurement, for example, altitude range, temperature bound, time of day, month, year, etc.  Below is a sample plot of wind speed statistics in December between 12 am and 6 am at 18—20 km altitude.
 
-![Figure: statistical plot of wind speed in December between 12 am and 6 am at 18 — 20 km altitude](https://)
+![Figure: statistical plot of wind speed in December between 12 am and 6 am at 18 — 20 km altitude](images/one_dim.png)
 
 ### Two Dimensional Statistics
 
-Similar to one-dimensional data analysis, two-dimensional data analysis and plot are supported with a single function call.  Below is a sample plot of wind speed vs. altitude in December between 12 am and 6 am.
+Similar to one-dimensional data analysis, two-dimensional data analysis and plot are supported with a single function call.  Below is a sample statistical plot of wind speed versus altitude in December between 12 am and 6 am.
 
-![Figure: statistical plot of wind speed versus altitude in December between 12 am and 6 am](https://)
+![Figure: statistical plot of wind speed versus altitude in December between 12 am and 6 am](images/two_dim.png)
 
 ### Higher Dimensional Statistics
 
-Higher dimensional data query and statistical counting are supported in code, but no plots are automatically generated for higher dimensional data analysis.  The user has to custom creative ways to plot these higher dimensional statistics.
+Higher dimensional data query and statistical counting are supported in code, but no plots are automatically generated.  The user has to create customized plots for visualizing higher dimensional statistics.
